@@ -1,0 +1,5 @@
+{
+  "API_BASE_URL": "http://localhost:4000",
+  "STORE_NAME": "Tienda La Esquina",
+  "SYNC_INTERVAL_SECONDS": "45"
+}
